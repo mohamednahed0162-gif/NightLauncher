@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'NightLauncher-GitHub-Project.zip'
+      - 'NightLauncher.zip'
 
 permissions:
   contents: read
@@ -32,9 +32,9 @@ jobs:
 
       - name: Extract Android project
         run: |
-          test -f NightLauncher-GitHub-Project.zip
+          test -f NightLauncher.zip
           mkdir -p project
-          unzip -q NightLauncher-GitHub-Project.zip -d project
+          unzip -q NightLauncher.zip -d project
 
       - name: Build debug APK
         run: |
